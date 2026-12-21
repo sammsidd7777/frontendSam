@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node init && vite",
-    "build": "node init && vite build",
+    "build": "node init && build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
